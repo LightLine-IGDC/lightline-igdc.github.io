@@ -1,0 +1,19 @@
+{
+	"geolocation": {
+		"data": {
+			"city": "Harbin",
+			"country": {
+				"code": "CN",
+				"name": "China"
+			},
+			"subdivision": {
+				"code": "HL",
+				"name": "Heilongjiang"
+			},
+			"timezone": "Asia/Shanghai",
+			"latitude": 45.75,
+			"longitude": 126.65
+		},
+		"timestamp": 1787147859332
+	}
+}
